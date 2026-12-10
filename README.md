@@ -45,8 +45,8 @@ Expected completion: April 2028
 
 My bilingual résumé will be published here when both versions are finalized.
 
-- [Résumé in English](#)
-- [Currículum en español](#)
+- [Résumé in English](CurriculumVitae.JUANELEAZARDELACRUZMALDONADO.pdf)
+- [Currículum en español](CurriculumVitae.JUANELEAZARDELACRUZMALDONADO.pdf)
 
 ## Contact
 
