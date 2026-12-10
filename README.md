@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi, my name is Juan Eleazar De La Cruz Maldonado
 
 <!--
 **DJuanCM/DJuanCM** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,13 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+________________________________
+<h1>Languagues, Library, Frameworks and SGBD that I have used</h1>
+<h5>
+-Java            -PHP
+-SQLSERVER       -React
+-MYSQL           -Typescript
+-Javascript      -C#
+-Next            
+</h5>
