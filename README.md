@@ -1,26 +1,34 @@
-## Hi, my name is Juan Eleazar De La Cruz Maldonado
+# ¡Hola! Soy Juan Eleazar 👋
 
-<!--
-**DJuanCM/DJuanCM** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Software Development Student | Java Developer in Progress
 
-Here are some ideas to get you started:
+Soy estudiante de **Desarrollo de Software en ITLA**, interesado en la programación, la resolución de problemas y la creación de soluciones tecnológicas útiles.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Actualmente estoy enfocado en fortalecer mis conocimientos de Java, programación orientada a objetos y desarrollo de aplicaciones.
 
-________________________________
-<h1>Languagues, Library, Frameworks and SGBD that I have used</h1>
-<h5>
--Java            -PHP
--SQLSERVER       -React
--MYSQL           -Typescript
--Javascript      -C#
--Next            
-</h5>
+### 💻 Tecnologías y herramientas
+
+- **Lenguaje:** Java
+- **Interfaces gráficas:** Java Swing
+- **Bases de datos:** Microsoft SQL Server
+- **Control de versiones:** Git y GitHub
+- **IDE:** Apache NetBeans
+
+### 🚀 Proyectos
+
+Aquí encontrarás proyectos académicos y personales en los que pongo en práctica mis conocimientos, experimento con nuevas ideas y continúo desarrollando mis habilidades como programador.
+
+### 📚 Actualmente aprendiendo
+
+- Java y programación orientada a objetos.
+- Estructuras de datos y algoritmos.
+- Desarrollo de software.
+- Buenas prácticas de programación.
+
+### 🎯 Objetivo
+
+Convertirme en un desarrollador de software capaz de diseñar, construir y mantener aplicaciones que aporten soluciones reales.
+
+---
+
+⭐ *Aprendiendo, construyendo y mejorando un proyecto a la vez.*
