@@ -1,0 +1,57 @@
+<div align="center">
+
+# Juan Eleazar De La Cruz
+
+### Estudiante de Desarrollo de Software | Desarrollador Java en formación
+
+Construyendo software, resolviendo problemas y aprendiendo cada día.
+
+[English](README.md) · [Español](README.es.md) · [Sitio web del portafolio](https://djuancm.github.io)
+
+</div>
+
+---
+
+## Sobre mí
+
+Soy estudiante de **Desarrollo de Software en ITLA**, interesado en la ingeniería de software, la resolución de problemas y la creación de aplicaciones útiles.
+
+Actualmente estoy fortaleciendo mis conocimientos de **Java**, programación orientada a objetos, desarrollo de aplicaciones de escritorio y bases de datos.
+
+## Tecnologías y herramientas
+
+- **Programación:** Java
+- **Aplicaciones de escritorio:** Java Swing
+- **Bases de datos:** Microsoft SQL Server
+- **Control de versiones:** Git y GitHub
+- **IDE:** Apache NetBeans
+
+## Proyectos destacados
+
+Iré agregando aquí mis proyectos a medida que publique y documente sus repositorios.
+
+| Proyecto | Descripción | Tecnologías |
+|---|---|---|
+| House Rent | Prototipo de interfaz de escritorio para gestionar propiedades en alquiler. | Java, Swing |
+| HotelDB | Aplicación académica grupal para operaciones de un hotel. | Java, Swing, JDBC, SQL Server |
+
+## Educación
+
+**Instituto Tecnológico de las Américas (ITLA)**  
+Desarrollo de Software  
+Fecha estimada de finalización: abril de 2028
+
+## Currículum
+
+Mi currículum bilingüe estará disponible aquí cuando ambas versiones estén finalizadas.
+
+- [Resume in English](#)
+- [Currículum en español](#)
+
+## Contacto
+
+- GitHub: [@DJuanCM](https://github.com/DJuanCM)
+
+---
+
+*Aprendiendo, construyendo y mejorando un proyecto a la vez.*

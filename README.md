@@ -1,34 +1,57 @@
-# ¡Hola! Soy Juan Eleazar 👋
+<div align="center">
+
+# Juan Eleazar De La Cruz
 
 ### Software Development Student | Java Developer in Progress
 
-Soy estudiante de **Desarrollo de Software en ITLA**, interesado en la programación, la resolución de problemas y la creación de soluciones tecnológicas útiles.
+Building software, solving problems, and learning every day.
 
-Actualmente estoy enfocado en fortalecer mis conocimientos de Java, programación orientada a objetos y desarrollo de aplicaciones.
+[English](README.md) · [Español](README.es.md) · [Portfolio website](https://djuancm.github.io)
 
-### 💻 Tecnologías y herramientas
-
-- **Lenguaje:** Java
-- **Interfaces gráficas:** Java Swing
-- **Bases de datos:** Microsoft SQL Server
-- **Control de versiones:** Git y GitHub
-- **IDE:** Apache NetBeans
-
-### 🚀 Proyectos
-
-Aquí encontrarás proyectos académicos y personales en los que pongo en práctica mis conocimientos, experimento con nuevas ideas y continúo desarrollando mis habilidades como programador.
-
-### 📚 Actualmente aprendiendo
-
-- Java y programación orientada a objetos.
-- Estructuras de datos y algoritmos.
-- Desarrollo de software.
-- Buenas prácticas de programación.
-
-### 🎯 Objetivo
-
-Convertirme en un desarrollador de software capaz de diseñar, construir y mantener aplicaciones que aporten soluciones reales.
+</div>
 
 ---
 
-⭐ *Aprendiendo, construyendo y mejorando un proyecto a la vez.*
+## About me
+
+I am a Software Development student at **ITLA** with an interest in software engineering, problem-solving, and building useful applications.
+
+I am currently strengthening my foundations in **Java**, object-oriented programming, desktop application development, and databases.
+
+## Technologies & tools
+
+- **Programming:** Java
+- **Desktop development:** Java Swing
+- **Databases:** Microsoft SQL Server
+- **Version control:** Git and GitHub
+- **IDE:** Apache NetBeans
+
+## Featured projects
+
+Projects will be added here as their repositories are published and documented.
+
+| Project | Description | Technologies |
+|---|---|---|
+| House Rent | Desktop interface prototype for managing rental properties. | Java, Swing |
+| HotelDB | Hotel operations application developed as an academic team project. | Java, Swing, JDBC, SQL Server |
+
+## Education
+
+**Instituto Tecnológico de las Américas (ITLA)**  
+Software Development  
+Expected completion: April 2028
+
+## Resume
+
+My bilingual résumé will be published here when both versions are finalized.
+
+- [Résumé in English](#)
+- [Currículum en español](#)
+
+## Contact
+
+- GitHub: [@DJuanCM](https://github.com/DJuanCM)
+
+---
+
+*Learning, building, and improving one project at a time.*

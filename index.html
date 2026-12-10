@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio of Juan Eleazar De La Cruz, Software Development student focused on Java.">
+  <title>Juan Eleazar De La Cruz | Developer Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home">JD<span>.</span></a>
+    <nav>
+      <a href="#about" data-en="About" data-es="Sobre mí">About</a>
+      <a href="#projects" data-en="Projects" data-es="Proyectos">Projects</a>
+      <a href="#education" data-en="Education" data-es="Educación">Education</a>
+      <a href="#resume" data-en="Resume" data-es="Currículum">Resume</a>
+    </nav>
+    <div class="language">
+      <button id="enBtn" class="active" type="button">EN</button>
+      <span>/</span>
+      <button id="esBtn" type="button">ES</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <p class="eyebrow" data-en="SOFTWARE DEVELOPMENT STUDENT" data-es="ESTUDIANTE DE DESARROLLO DE SOFTWARE">SOFTWARE DEVELOPMENT STUDENT</p>
+      <h1 data-en="Hello, I'm Juan Eleazar." data-es="Hola, soy Juan Eleazar.">Hello, I'm Juan Eleazar.</h1>
+      <h2 data-en="I build. I learn. I improve." data-es="Construyo. Aprendo. Mejoro.">I build. I learn. I improve.</h2>
+      <p class="intro" data-en="I am a Software Development student at ITLA, focused on Java, object-oriented programming, and building useful applications." data-es="Soy estudiante de Desarrollo de Software en ITLA, enfocado en Java, programación orientada a objetos y creación de aplicaciones útiles.">I am a Software Development student at ITLA, focused on Java, object-oriented programming, and building useful applications.</p>
+      <div class="actions">
+        <a class="button primary" href="#projects" data-en="Explore projects" data-es="Ver proyectos">Explore projects</a>
+        <a class="button secondary" href="https://github.com/DJuanCM" target="_blank" rel="noreferrer">GitHub ↗</a>
+      </div>
+      <div class="tags"><span>Java</span><span>Java Swing</span><span>SQL Server</span><span>Git</span></div>
+    </section>
+
+    <section class="section" id="about">
+      <p class="eyebrow" data-en="01 / ABOUT" data-es="01 / SOBRE MÍ">01 / ABOUT</p>
+      <h2 data-en="Curious by nature. Developer by choice." data-es="Curioso por naturaleza. Desarrollador por elección.">Curious by nature. Developer by choice.</h2>
+      <p data-en="I enjoy understanding how software works and turning requirements into practical solutions. I am continuously developing my programming skills through academic and personal projects." data-es="Me interesa comprender cómo funciona el software y convertir requisitos en soluciones prácticas. Continúo desarrollando mis habilidades mediante proyectos académicos y personales.">I enjoy understanding how software works and turning requirements into practical solutions. I am continuously developing my programming skills through academic and personal projects.</p>
+    </section>
+
+    <section class="section" id="projects">
+      <p class="eyebrow" data-en="02 / SELECTED WORK" data-es="02 / PROYECTOS">02 / SELECTED WORK</p>
+      <h2 data-en="Projects" data-es="Proyectos">Projects</h2>
+      <div class="cards">
+        <article class="project">
+          <p class="project-type">JAVA · SWING</p>
+          <h3>House Rent</h3>
+          <p data-en="Desktop interface prototype for a property rental management system." data-es="Prototipo de interfaz de escritorio para un sistema de gestión de alquileres.">Desktop interface prototype for a property rental management system.</p>
+        </article>
+        <article class="project">
+          <p class="project-type">JAVA · JDBC · SQL SERVER</p>
+          <h3>HotelDB</h3>
+          <p data-en="Academic team project focused on hotel reception operations and database integration." data-es="Proyecto académico grupal enfocado en operaciones de recepción hotelera e integración con base de datos.">Academic team project focused on hotel reception operations and database integration.</p>
+        </article>
+      </div>
+      <p class="note" data-en="Project repository links can be added once the repositories are public." data-es="Los enlaces a los repositorios se agregarán cuando estén publicados.">Project repository links can be added once the repositories are public.</p>
+    </section>
+
+    <section class="section" id="education">
+      <p class="eyebrow" data-en="03 / EDUCATION" data-es="03 / EDUCACIÓN">03 / EDUCATION</p>
+      <h2>ITLA</h2>
+      <p data-en="Software Development · Expected completion: April 2028" data-es="Desarrollo de Software · Finalización estimada: abril de 2028">Software Development · Expected completion: April 2028</p>
+    </section>
+
+    <section class="section resume" id="resume">
+      <p class="eyebrow" data-en="04 / RESUME" data-es="04 / CURRÍCULUM">04 / RESUME</p>
+      <h2 data-en="Résumé" data-es="Currículum">Résumé</h2>
+      <p data-en="The English and Spanish PDF versions will be added here after the résumé content is finalized." data-es="Las versiones PDF en inglés y español se agregarán aquí cuando el contenido del currículum esté finalizado.">The English and Spanish PDF versions will be added here after the résumé content is finalized.</p>
+      <span class="coming" data-en="PDF versions coming soon" data-es="Versiones PDF próximamente">PDF versions coming soon</span>
+    </section>
+  </main>
+
+  <footer>
+    <span>© <span id="year"></span> Juan Eleazar De La Cruz</span>
+    <a href="https://github.com/DJuanCM" target="_blank" rel="noreferrer">@DJuanCM ↗</a>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
