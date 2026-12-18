@@ -1,6 +1,6 @@
 <div align="center">
 
-# Juan Eleazar De La Cruz
+# Juan Eleazar De La Cruz Maldonado
 
 ### Estudiante de Desarrollo de Software | Desarrollador Java en formación
 
@@ -34,6 +34,7 @@ Iré agregando aquí mis proyectos a medida que publique y documente sus reposit
 |---|---|---|
 | House Rent | Prototipo de interfaz de escritorio para gestionar propiedades en alquiler. | Java, Swing |
 | HotelDB | Aplicación académica grupal para operaciones de un hotel. | Java, Swing, JDBC, SQL Server |
+| Sistema-de-Tienda-Online | Sistema para cualquier compañia que necesite administrar las ventas y el inventario de su compañia. | React, Typescript, Stripe, SQL Server, Next.js |
 
 ## Educación
 
