@@ -1,6 +1,6 @@
 <div align="center">
 
-# Juan Eleazar De La Cruz
+# Juan Eleazar De La Cruz Maldonado
 
 ### Software Development Student | Java Developer in Progress
 
