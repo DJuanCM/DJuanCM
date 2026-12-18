@@ -20,11 +20,12 @@ Actualmente estoy fortaleciendo mis conocimientos de **Java**, programación ori
 
 ## Tecnologías y herramientas
 
-- **Programación:** Java
-- **Aplicaciones de escritorio:** Java Swing
+- **Programacion:** Java, Typescript, React
+- **Framework:** Java Swing, Next.js
 - **Bases de datos:** Microsoft SQL Server
-- **Control de versiones:** Git y GitHub
-- **IDE:** Apache NetBeans
+- **Control de versiones:** Git and GitHub
+- **IDE:** Apache NetBeans, Visual Studio Code
+- **Herramientas:** Stripe, Vercel
 
 ## Proyectos destacados
 
