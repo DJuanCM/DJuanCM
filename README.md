@@ -33,7 +33,7 @@ Projects will be added here as their repositories are published and documented.
 
 | Project | Description | Technologies |
 |---|---|---|
-| House Rent <a href="https://github.com/DJuanCM/houserent">| Desktop interface prototype for managing rental properties. </a>| Java, Swing |
+| <a href="https://github.com/DJuanCM/houserent">House Rent </a>| Desktop interface prototype for managing rental properties. | Java, Swing |
 | <a href="https://github.com/WalbertLR/SistemaRecepcionHotel">HotelDB </a>| Hotel operations application developed as an academic team project. | Java, Swing, JDBC, SQL Server |
 |<a href="https://github.com/DJuanCM/Sistema-de-Tienda-Online"> Sistema-de-Tienda-Online </a>| System for a any company that need manage the sells and the inventary. | React, Typescript, Stripe, SQL Server, Next.js |
 
