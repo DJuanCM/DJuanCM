@@ -20,11 +20,12 @@ I am currently strengthening my foundations in **Java**, object-oriented program
 
 ## Technologies & tools
 
-- **Programming:** Java
-- **Desktop development:** Java Swing
+- **Programming:** Java, Typescript, React
+- **Framework/GUI:** Java Swing, Next.js
 - **Databases:** Microsoft SQL Server
 - **Version control:** Git and GitHub
-- **IDE:** Apache NetBeans
+- **IDE:** Apache NetBeans, Visual Studio Code
+- **Tools:** Stripe, Vercel
 
 ## Featured projects
 
@@ -34,6 +35,7 @@ Projects will be added here as their repositories are published and documented.
 |---|---|---|
 | House Rent | Desktop interface prototype for managing rental properties. | Java, Swing |
 | HotelDB | Hotel operations application developed as an academic team project. | Java, Swing, JDBC, SQL Server |
+| Sistema-de-Tienda-Online | System for a any company that need manage the sells and the inventary. | React, Typescript, Stripe, SQL Server, Next.js |
 
 ## Education
 
