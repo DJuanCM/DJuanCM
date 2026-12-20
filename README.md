@@ -15,8 +15,10 @@ Building software, solving problems, and learning every day.
 ## About me
 
 I am a Software Development student at **ITLA** with an interest in software engineering, problem-solving, and building useful applications.
-
 I am currently strengthening my foundations in **Java**, object-oriented programming, desktop application development, and databases.
+
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/juann_dlcm) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:juanedlcmaldonado@gmail.com) 
+
 
 ## Technologies & tools
 
