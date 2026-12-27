@@ -8,10 +8,7 @@ Construyendo software, resolviendo problemas y aprendiendo cada día.
 
 [English](README.md) · [Español](README.es.md) · [Sitio web del portafolio](https://djuancm.github.io)
 
-
-<div>
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/juann_dlcm) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:juanedlcmaldonado@gmail.com)[![Linkdlin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/juan-de-la-cruz-908763396/) 
-</div>
 
 </div>
 
