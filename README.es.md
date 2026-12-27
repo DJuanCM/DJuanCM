@@ -17,7 +17,7 @@ Construyendo software, resolviendo problemas y aprendiendo cada día.
 Soy estudiante de **Desarrollo de Software en ITLA**, interesado en la ingeniería de software, la resolución de problemas y la creación de aplicaciones útiles.
 
 Actualmente estoy fortaleciendo mis conocimientos de **Java**, programación orientada a objetos, desarrollo de aplicaciones de escritorio y bases de datos.
-
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/juann_dlcm) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:juanedlcmaldonado@gmail.com)[![Linkdlin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/juan-de-la-cruz-908763396/) 
 ## Tecnologías y herramientas
 
 - **Programacion:** Java, Typescript, React
